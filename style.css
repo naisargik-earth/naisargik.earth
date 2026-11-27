@@ -1,0 +1,173 @@
+:root {
+  --forest: #1C3826;
+  --canopy: #2C5C3A;
+  --moss: #4E7A52;
+  --red-laterite: #6E2A0C;
+  --terra: #873E1D;
+  --dark-laterite: #4A3728;
+  --laterite: #8C6B4A;
+  --dust: #C4A882;
+  --cream: #F5EEE2;
+
+  --et: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --gs: Optima, 'Optima LT STD', Candara, 'Trebuchet MS', sans-serif;
+  --wordmark: 'ETBembo', 'ET Book', Palatino, 'Palatino Linotype', Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--cream); }
+
+body {
+  margin: 0;
+  font-family: var(--et);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--dark-laterite);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Header and navigation */
+header.site {
+  padding: 2rem 0 1rem;
+}
+header.site .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+.wordmark {
+  font-family: var(--wordmark);
+  font-style: italic;
+  font-size: 1.6rem;
+  color: var(--forest);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  line-height: 1;
+}
+.wordmark img {
+  display: block;
+  height: 2.4rem;
+  width: auto;
+}
+nav.site a {
+  font-family: var(--gs);
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: var(--canopy);
+  text-decoration: none;
+  margin-left: 1.25rem;
+}
+nav.site a:first-child { margin-left: 0; }
+nav.site a:hover,
+nav.site a[aria-current="page"] {
+  color: var(--red-laterite);
+  border-bottom: 1px solid var(--dust);
+}
+
+main { padding: 1.5rem 0 3rem; }
+
+/* Headings */
+h1, h2, h3 {
+  font-family: var(--gs);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0;
+}
+h1 {
+  color: var(--forest);
+  font-size: 2rem;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+}
+h2 {
+  color: var(--red-laterite);
+  font-size: 1.4rem;
+  margin: 0.2rem 0 0.75rem;
+}
+h3 {
+  color: var(--red-laterite);
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.4rem;
+}
+.num {
+  display: block;
+  font-family: var(--gs);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: var(--moss);
+}
+
+/* Body text */
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+li { margin: 0.4rem 0; }
+strong { color: var(--canopy); font-weight: 600; }
+em { color: var(--terra); }
+
+a {
+  color: var(--terra);
+  text-decoration: underline;
+  text-decoration-color: var(--dust);
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-color: var(--terra); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--dust);
+  margin: 2.25rem 0;
+}
+
+.lede {
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: var(--forest);
+}
+
+.cta {
+  margin-top: 2rem;
+}
+.cta a {
+  font-family: var(--gs);
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  border: 1px solid var(--canopy);
+  border-radius: 3px;
+  color: var(--canopy);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.cta a:hover {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--cream);
+}
+
+/* Footer */
+footer.site {
+  border-top: 1px solid var(--dust);
+  padding: 1.5rem 0 2.5rem;
+  font-family: var(--gs);
+  font-size: 0.85rem;
+  color: var(--laterite);
+}
+footer.site p { margin: 0.2rem 0; }
+footer.site a { color: var(--laterite); }
+
+@media (max-width: 30rem) {
+  body { font-size: 1rem; }
+  h1 { font-size: 1.7rem; }
+  nav.site a { margin-left: 0.9rem; }
+}
