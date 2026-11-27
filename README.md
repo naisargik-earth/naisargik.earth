@@ -11,8 +11,6 @@ CNAME                 → tells GitHub Pages the custom domain
 favicon.png           → add this yourself from the logo files
 ```
 
-Notes links out to https://notes.naisargik.earth (Substack), so it has no file here.
-
 ## Preview locally
 
 ```
